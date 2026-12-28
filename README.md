@@ -18,7 +18,6 @@ Hi, I'm **Ayushi Srivastava** — a B.Tech undergraduate in **Mechanical and Sma
 ## 🚀 Featured Projects:
 - **[`SMARTBEAM-AI`](https://github.com/ayushi3d/SMARTBEAM-AI)** — AI-accelerated 2D topology optimization using a PyTorch U-Net surrogate trained on a SIMP FEA solver, exporting clean `.stl` and `.dxf` CAD geometry.
 - **[`OPTISCAN-QA`](https://github.com/ayushi3d/OPTISCAN-QA)** — End-to-end surface defect Automated Optical Inspection (AOI) pipeline with CLAHE illumination normalization, ResNet18 + Grad-CAM localization, $\text{mm}^2$ metrology, ONNX export, and a 3D-printable camera rig.
-- **[`CS-1202`](https://github.com/ayushi3d/CS-1202)** — Hands-on implementations across classical search, neural network fundamentals, and industrial anomaly detection.
 
 ---
 
